@@ -4,4 +4,5 @@ Vídeos promocionales del juego de Roblox **¡Dispara un Dino!** Se publican en 
 
 | Archivo | Tema |
 |---|---|
-| `videos/01-que-dino-es.mp4` | ¿Qué dino es? 1 entre 166.320 |
+| `videos/01-que-dino-es-proximamente.mp4` | ¿Qué dino es? Final «Próximamente» (antes del lanzamiento) |
+| `videos/01-que-dino-es.mp4` | ¿Qué dino es? Final «Gratis en Roblox» (para el lanzamiento) |
