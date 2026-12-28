@@ -2,7 +2,13 @@
 
 Vídeos promocionales del juego de Roblox **¡Dispara un Dino!** Se publican en [@fireblakstudio](https://www.tiktok.com/@fireblakstudio).
 
-| Archivo | Tema |
-|---|---|
-| `videos/01-que-dino-es-proximamente.mp4` | ¿Qué dino es? Final «Próximamente» (antes del lanzamiento) |
-| `videos/01-que-dino-es.mp4` | ¿Qué dino es? Final «Gratis en Roblox» (para el lanzamiento) |
+| Fecha | Archivo | Tema |
+|---|---|---|
+| 28 dic 2026 (publicado) | `videos/01-que-dino-es-proximamente.mp4` | ¿Qué dino es? |
+| 29 dic 2026 | `videos/02-adivina-el-dino.mp4` | ¿Aciertas los 5? |
+| 30 dic 2026 | `videos/03-golems-del-1-al-16.mp4` | Del golem 1 al 16 |
+| 31 dic 2026 | `videos/04-ejercito-contra-golem.mp4` | 10 dinos contra 1 golem |
+| 1 ene 2027 | `videos/05-abro-un-huevo.mp4` | Abro un huevo |
+| 2 ene 2027 | `videos/06-elige-tu-dino.mp4` | Elige tu dino |
+| 3 ene 2027 | `videos/07-que-le-falta.mp4` | ¿Qué le añadirías? |
+| Día del lanzamiento | `videos/01-que-dino-es.mp4` | ¿Qué dino es? Final «Gratis en Roblox» |
